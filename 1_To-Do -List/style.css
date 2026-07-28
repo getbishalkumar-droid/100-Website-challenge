@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #d7f4ab;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.main-heading{
+    font-family: roboto;
+    color: rgb(112, 71, 57);
+    margin-top:20px ;
+}
+
+.main-heading span{
+    color: rgb(38, 128, 0);
+}
+
+.container{
+    height: 80vh;
+    width: 80vw;
+    background-color: rgb(233, 233, 222);
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 30px;
+    padding-top: 0;
+    overflow: auto;
+
+}
+
+.heading img{
+    position: relative;
+    top: 10px;
+}
+
+.body{
+    margin-top: 40px;
+    color: rgb(68, 67, 67);
+    font-size: 0.9em;   
+}
+
+.body fieldset{
+    border: none;
+    
+    
+}
+
+.progressbar {
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 15px;
+    background-color: #d7f4ab;
+    color: white;
+    font-weight: bold ;
+    height: 3vh;
+    font-size:0.8em ;
+}
+
+.progressbar div{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background-color: rgb(59, 177, 23);
+    width: 0%;
+    height: 100%;
+    transition: width 0.25s ease-in-out;
+    overflow: hidden;
+   }
+
+
+.body .alert{
+    margin-top:20px ;
+    color: red;
+    position: relative;
+    left: -1000px;
+}
+
+/* task section */
+.task{
+   
+    margin-top: 7vh;
+    height: 60px;
+    background-color: rgb(232, 241, 230);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding-right: 10px;
+    flex-wrap: warp ;
+    
+}
+#task1{
+    margin-top: 5vh;
+}
+
+.task .circle{
+    border: 1px solid rgb(160, 155, 155);
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    margin-left: 15px;
+    margin-right: 5px;
+    flex-shrink: 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+/* property after complement */
+    /* background-color: rgb(14, 13, 13); */
+    
+}
+
+.ticknotvis{
+     display: none;  
+}
+
+
+
+.task input{
+    border: none;
+    background-color: inherit;
+    flex-grow: 1;
+    align-self: stretch;
+    outline: none;
+    font-weight: 500;
+    font-size: 1.2em;
+    
+}
+
+.task input::placeholder{
+    color: rgb(160, 155, 155);
+}
+
+/* message */
+
+.foot {
+    padding-top: 40px;
+    text-align: center;
+
+}
+
+footer {
+    padding-top: 30px;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+
+/* styling after Task completment */
+
+/* given to circle */
+.completed {
+    background-color: rgb(14, 13, 13);
+}
+
+/* remove ticknotvis and give tickvis */
+.tickvis{
+    display: block;
+}
+
+/* give visible class to .body p */
+
+#alertvis{
+   left: 0px;
+}
+
+.line{
+    color: rgb(31, 219, 31);
+    text-decoration-line: line-through;
+}
+
+/* messages and progress bar */
+.case1 {
+    width: 33.33333%;
+}
+
+/****************************************************************************/
+@font-face {
+    font-family: roboto;
+    src: url(./font/Roboto-Italic-VariableFont_wdth\,wght.ttf);
+}
+
+@font-face {
+    font-family: Yuyu;
+    src: url(./font/Yuyu-Regular.ttf);
+}

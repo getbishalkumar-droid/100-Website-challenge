@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Bishal Kumar Mahato">
+    <meta name="Discription" content="To-Do-List application">
+    <title>To-Do-List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="main-heading"><span>Focus on</span> Today</h1>
+    </header>
+    <main>
+        <div class="container">
+            <section class="heading">
+                <h2>Today&ensp; <img src="image/sun.png" alt="sun" height="40px"></h2>
+            </section>
+            <section class="body">
+                <fieldset>
+                    <legend>Raise the bar by completing your goals!</legend>
+                    <div class="progressbar">
+                        <div>
+                            <span ></span>
+                        </div>
+                    </div>
+                    <p class="alertvis alert">Please set all the 3 goals!</p>
+                    <!-- TASK SECTION -->
+                     <div class="task" id="task1">
+                        <div class="circle"><img class="ticknotvis" src="image/tick.png" alt="tick" height="20px" width="20px">
+                        </div>
+                        <input type="text" name="Task1" id="first" placeholder="Enter your first Task..."
+                        autocomplete="on" autofocus>
+                     </div>
+
+                     <div class="task"  id="task2">
+                        <div class="circle"><img class="ticknotvis" src="image/tick.png" alt="tick"  height="20px" width="20px"></div>
+                        <input type="text" name="Task 2" id="second" placeholder="Enter your second Task..."
+                        autocomplete="on">
+                     </div>
+
+                     <div class="task"  id="task3">
+                        <div class="circle"><img class="ticknotvis" src="image/tick.png" alt="tick" height="20px" width="20px"></div>
+                        <input type="text" name="Task 3" id="third" placeholder="Enter your third Task..."
+                        autocomplete="on">
+                     </div>
+                     
+                </fieldset>
+            </section>
+            <section class="foot">
+                <p>"Move one step ahead, today!"</p>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>Made with ❤️ by Bishal Kumar </p>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
